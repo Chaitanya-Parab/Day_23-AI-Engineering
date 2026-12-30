@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "source_pdf_name": "Machine learning.pdf",
+  "source_pdf_sha256": "6fdbc288eb9cb72ab6b5eedf7d27ef702b8dbcb5d89e1c11e337b2c11c74311d",
+  "created_at": "2026-12-30T08:30:45.821071+00:00",
+  "questions": [
+    {
+      "question": "What is machine learning a branch of?",
+      "expected_answer": "Artificial intelligence",
+      "expected_pages": [
+        1
+      ]
+    },
+    {
+      "question": "What are the three primary learning paradigms of machine learning?",
+      "expected_answer": "Supervised, unsupervised, and reinforcement learning",
+      "expected_pages": [
+        1
+      ]
+    },
+    {
+      "question": "What type of data does unsupervised learning work with?",
+      "expected_answer": "Unlabeled data",
+      "expected_pages": [
+        1
+      ]
+    },
+    {
+      "question": "What is the common pitfall called where a model simply memorizes the training examples?",
+      "expected_answer": "Overfitting",
+      "expected_pages": [
+        1
+      ]
+    },
+    {
+      "question": "How do recommendation engines on streaming platforms and e-commerce sites utilize machine learning?",
+      "expected_answer": "They tailor content to individual preferences",
+      "expected_pages": [
+        1
+      ]
+    },
+    {
+      "question": "Why can machine learning models unintentionally inherit and amplify human biases?",
+      "expected_answer": "Because models learn from historical data that contains human biases",
+      "expected_pages": [
+        1
+      ]
+    }
+  ]
+}

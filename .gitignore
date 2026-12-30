@@ -1,0 +1,13 @@
+# Secrets and local environment
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local vector database and generated artifacts
+chroma_db/
+*.log
